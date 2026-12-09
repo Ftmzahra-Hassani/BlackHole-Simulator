@@ -24,7 +24,6 @@ moving through the gravitational field of a Schwarzschild black hole.
 
 The simulation uses the Schwarzschild null-geodesic equation
 in geometrized units (G = c = M = 1).
-![Photon Trajectory Around a Black Hole](images/light_trajectory.gif)
 
 
 ## Mathematical Model
@@ -93,29 +92,6 @@ E = \frac{v^2}{2} - \frac{GM}{r}
 - Pandas
 - Jupyter Notebook
 - ipywidgets
-
-## Installation
-
-Clone this repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd blackhole_simulator
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Launch Jupyter:
-
-```bash
-jupyter notebook
-```
-
-Open `blackhole_simulator.ipynb`.
 
 ## Physics Notes
 
