@@ -24,6 +24,7 @@ moving through the gravitational field of a Schwarzschild black hole.
 
 The simulation uses the Schwarzschild null-geodesic equation
 in geometrized units (G = c = M = 1).
+![Photon Trajectory Around a Black Hole](images/light_trajectory.gif)
 
 
 ## Mathematical Model
